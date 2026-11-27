@@ -11,10 +11,10 @@ const NAV_ITEMS = [
 ]
 
 const PROFILE = {
-  name: 'Dr. Ahmad bin Yusof',
-  role: 'Senior Lecturer',
-  dept: 'Electrical Engineering',
-  staffId: 'PL-2024-001',
+  name: 'Naily Akmal Mohd Zamri',
+  role: 'Lecturer',
+  dept: 'Dept. of Electrical Engineering',
+  institution: 'Politeknik Sultan Idris Shah (PSIS)',
 }
 
 export default function Sidebar() {
@@ -53,6 +53,7 @@ export default function Sidebar() {
           <div className="profile-name">{PROFILE.name}</div>
           <div className="profile-role">{PROFILE.role}</div>
           <div className="profile-dept">{PROFILE.dept}</div>
+          <div className="profile-dept">{PROFILE.institution}</div>
         </div>
       </div>
     </aside>
